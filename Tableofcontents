@@ -1,0 +1,81 @@
+Table of Contents
+
+Module 1: Getting Started with Red Hat
+
+Lesson 1: Understanding Red Hat Enterprise Linux
+
+Lesson 2: Installing Red Hat Enterprise Linux
+
+Module 2: Getting Started with Basic Tasks
+
+Lesson 3: Using the Command Line
+
+Lesson 4: Exploring Essential Tools
+
+Lesson 5: Understanding The Bash Shell
+
+Module 3: Performing Basic System Management Tasks
+
+Lesson 6: Using Essential File Management Tools
+
+Lesson 7: Managing Text Files
+
+Lesson 8: Using root Privileges
+
+Lesson 9: Managing Users and Groups
+
+Lesson 10: Securing Files with Permissions
+
+Lesson 11: Managing Network Configuration
+
+Module 4: Performing Daily Administration Tasks
+
+Lesson 12: Managing Software
+
+Lesson 13: Monitoring Activity
+
+Lesson 14: Managing Processes
+
+Lesson 15: Working with Systemd
+
+Lesson 16: Task Scheduling
+
+Lesson 17: Configuring Logging
+
+Module 5: Managing Storage
+
+Lesson 18: Working with Partitions and Mounts
+
+Lesson 19: Using Logical Volume Manager
+
+Lesson 20: Managing Stratis
+
+Module 6: Performing Advanced System Administration Tasks
+
+Lesson 21: Managing the Boot Procedure
+
+Lesson 22: Troubleshooting RHEL
+
+Lesson 23: Automating with Bash Scripts
+
+Module 7: Managing and Securing Network Services
+
+Lesson 24: Managing SSH
+
+Lesson 25: Running HTTP Services
+
+Lesson 26: Securing RHEL with SELinux
+
+Lesson 27: Applying Network Security
+
+Lesson 28: Running Automatic Installations
+
+Lesson 29: Configuring Time Services
+
+Lesson 30: Using Remote Filesystems and Automount
+
+Lesson 31: Running Containers
+
+Module 8: RHCSA RHEL 9 Sample Exam
+
+Lesson 32: Hands-on RHCSA Practice Exam
